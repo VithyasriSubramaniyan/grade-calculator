@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade calculater</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p>Use this calculator to find out the grade of a course based
+         on weighted averages. This calculator accepts both numerical as well as letter grades. It also can calculate the grade
+         needed for the remaining assignments in order to get a desired grade for an ongoing course.</p>
+    <div class="container">
+        <h1> Grade Analyzer</h2>
+            <div class="enter">
+                <input type="number" id="1" placeholder="Subject 1">
+                <input type="number" id="2" placeholder="Subject 2">
+                <input type="number" id="3" placeholder="Subject 3">
+                 <input type="number" id="4" placeholder="Subject 4">
+
+            </div>
+            <button onclick="analyze()">Check Result</button>
+             <div class="display">
+             <p id ="total" placeholder="Total" >Total</p>
+             <p id ="avg" placeholder="avg" >Average</p>
+              <p id ="grade" placeholder="grade" >Grade</p>
+             </div>
+    </div>
+
+
+   
+
+
+<script src="script.js"></script> 
+</body>
+</html>
